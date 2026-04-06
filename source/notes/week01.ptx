@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="notes-week-01">
+  <title>Week 1 MA-190 formula sheet></title>
+
+  <introduction>
+    <p>
+      This is an outline of the formula we covered in MA-190 class.
+    </p>
+  </introduction>
+
+  <!-- Can also be <handout> instead of <subsection> to get a printable version -->
+  <subsection>
+    <title>Monday 8/22 ada</title>
+
+    <p>
+    </p>
+  </subsection>
+
+
+  <subsection>
+    <title>Law of sines and cosines</title>
+
+<p>
+      <md>
+      <mrow> \amp \amp a^2=b^2+c^2-2bc\cos A </mrow>
+      <mrow> \dfrac{\sin A}{a}=\dfrac{\sin B}{b}=\dfrac{\sin C}{c} 
+\amp \amp b^2=a^2+c^2-2ac\cos B </mrow>
+      <mrow> \amp \amp c^2=a^2+b^2-2ab\cos C ,</mrow>
+      </md>
+    </p>
+  </subsection>
+
+
+  <subsection>
+    <title>Friday 8/26</title>
+
+    <p>
+    </p>
+  </subsection>
+</section>
