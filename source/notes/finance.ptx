@@ -1,0 +1,1401 @@
+<p>
+  1.1
+</p>
+
+
+<chapter>
+  <title>Personal Finance</title>
+
+  <section>
+    <title>Understanding Interest: Simple Interest</title>
+
+    <p>
+      Interest is the dollar amount that we get paid for lending money or pay for borrowing money. When we deposit money in a financial institution, the institution pays us interest for its use. When we borrow money, interest is the price we pay for the privilege of using the money until we repay it.
+    </p>
+    [enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners]The amount of money that we deposit or borrow is called the <alert>principal</alert>. The amount of interest depends on the principal, the interest <alert>rate</alert>, which is given as a percent and various from bank to bank, and the length of time for which the money is deposited. <alert>Simple interest</alert> involves interest calculated <alert>only on the principal</alert>.  <alert>Interest = Principal <m>\times</m> rate <m>\times</m> time</alert>
+    <md>
+      I = Prt
+    </md>
+
+    The rate, <m>r</m>, is expressed as a decimal when you calculating simple interest.[Calculating Simple interest for a year] You deposit $2,000 in a savings account, which has a rate 6.0%. Find the interest at the end of the first year.<p />[Calculating Simple interest for more than a year] A student took out a simple interest loan for $1,300 for two years at a rate of 7.5%to purchase a used car. What is the interest on the loan?<p />
+    <p>
+      When a loan is repaid, the interest is added to the original principal to find the total amount due. In example 2, at the end of 2 years the student will have to repay
+    </p>
+
+    <blockquote>
+      <p>
+        Principal + Interest = $1,300 + $195 = $1,495.00.
+      </p>
+    </blockquote>
+
+    <p>
+      In general, after t years the amount due, A, can be determined as follows:
+      <md>
+        A=P + \underbrace{I}_{I=Prt}=P + Prt=P(1+rt)
+      </md>
+    </p>
+    [enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners] <alert>Future value = Principal + Interest</alert>: The amount due, <m>A</m>, is called the <alert>future value</alert> of the loan. The principal borrowed <m>P</m> is also known as the loan's <alert>present value</alert>.
+    <md>
+      A=P(1+rt)
+    </md>
+    [Calculating Future value] A loan of $1,060 has been made at 6.5%for three months. Find the loan's future value.
+    <p>
+    </p>
+
+    [Determining a simple interest rate] You borrow $2,500 from a friend and promise to pay back $2,655 in six months. What simple interest rate will you pay?<p />[Determine a present value] How much should you put an investment paying a simple interest rate of 8.0 %if you need $3000 in six months?<p /><p />Treasury bills (T-bills) can be purchased from the U.S. Treasury Department. You buy a T-bill for $981.60 that pays $1,000 in 13 weeks. What simple interest rate, to the nearest tenth of a percent, does this T-bill earn?
+    <p>
+    </p>
+
+    A bank offers a CD that pays a simple interest rate of 4.5%. How much must you put in this CD now in order to have $8,000 for a kitchen remodeling project in two years? Round up to the nearest cent.<p />You deposit $1,000 in a savings account at a bank that has a rate of 1.95%. Find a future value at the end of 5 years.<p />[make sense?] Determine whether each statement make sense or not, explain your reasoning.
+    <ol>
+      <li>
+        <p>
+          After depositing $1,500 in an account at a rate of 4%, my balance at the end of the first year was <m>\$(1500)(0.04).</m>
+        </p>
+      </li>
+
+      <li>
+        <p>
+          I planned to save $5,000 in four years, computed the present value to be $3,846.153, so I round the principal to $3,846.15.
+        </p>
+      </li>
+    </ol>
+
+    <p>
+    </p>
+  </section>
+
+  <section>
+    <title>Saving Money: Compound Interest</title>
+
+    <p>
+      In 1626, Peter Minuit convinced the wrappinger Indians to sell him Manhattan Island for $24. If the native American had <alert>put the $24 into a bank account at a 5%interest rate</alert> compound annually, by the year 2021 there would be well over $5.6 billion in the account!
+    </p>
+
+    <p>
+      So, how did the present value of Manhattan in 1626 attain a future value of over $5.6 billion in 2021, 395 years at 5%simple interest is
+      <md>
+        A=P(1+rt)=24(1+(0.05)(395))=498.00
+      </md>
+      or $498.00 compared to over $5.6 billion.
+    </p>
+    [enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners] <alert>Compound interest</alert> is interest computed on the original principal as well as on any accumulated interest.
+    <p>
+      For example, suppose you deposit $1,000 in a savings account at a rate of 5%. Following table shows how the investment grows.
+    </p>
+
+    <table>
+      <blockquote>
+        <p>
+          <tabular>
+            <col halign="center" right="minor" /><col right="minor" /><col right="minor" /><col />
+            <row />
+              <row>
+                <cell>Year</cell>
+                <cell>Beginning Balance ($)</cell>
+                <cell>Interest Earned: <m>I=Prt</m></cell>
+                <cell>New Balance($)</cell>
+              </row>
+
+              <row>
+                <cell />
+              </row>
+
+              <row>
+                <cell>1</cell>
+                <cell>$1,000.00</cell>
+                <cell><m>I=\$ 1,000.00 \times 0.05\times 1=50</m></cell>
+                <cell>$1,050.00</cell>
+              </row>
+
+              <row>
+                <cell />
+              </row>
+
+              <row>
+                <cell>2</cell>
+                <cell>$1,050.00</cell>
+                <cell><m>I=\$ 1,050.00 \times 0.05\times 1=52.50</m></cell>
+                <cell>$1,102.50</cell>
+              </row>
+
+              <row>
+                <cell />
+              </row>
+
+              <row>
+                <cell>3</cell>
+                <cell>$1,102.50</cell>
+                <cell><m>I=\$ 1,102.50 \times 0.05\times 1=55.13</m></cell>
+                <cell>$1,157.63</cell>
+              </row>
+
+              <row>
+                <cell />
+              </row>
+
+              <row>
+                <cell>4</cell>
+                <cell>$1,157.63</cell>
+                <cell><m>I=\$ 1,157.63 \times 0.05\times 1=57.88</m></cell>
+                <cell>$1,215.51</cell>
+              </row>
+
+              <row>
+                <cell />
+              </row>
+
+              <row>
+                <cell />
+                <cell />
+                <cell />
+                <cell />
+              </row>
+
+              <row>
+                <cell>5</cell>
+                <cell>$1,215.51</cell>
+                <cell />
+                <cell />
+              </row>
+
+              <row>
+                <cell />
+              </row>
+
+              <row>
+                <cell />
+                <cell />
+                <cell />
+                <cell />
+              </row>
+
+              <row>
+                <cell>6</cell>
+                <cell />
+                <cell />
+                <cell />
+              </row>
+
+              <row>
+                <cell />
+              </row>
+            </tabular>
+          </p>
+        </blockquote>
+      </table>
+
+      <p>
+        The fast way to determine the amount, <m>A,</m> in the account subject to compound interest is the following formula. If <m>P</m> dollars are deposited at rate <m>r</m>, in decimal form, subject to compound interest, then the amount, <m>A</m>, of money in the account after t years is given by
+      </p>
+      [enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners] Calculating the amount in an account <alert>for compound interest paid once year:</alert>
+      <md>
+        A=P(1+r)^{t}
+      </md>
+      where the amount <m>A</m> is the account's <alert>future value</alert> and the principal <m>P</m> is its <alert>present value</alert>.You deposit $2,000 in a savings account, which has a rate 6%. Find the amount, A, of money in the account after 3 years subject to compound interest. and find the interest.
+      <p>
+        Calculating the amount in an account <alert>for compound interest paid more than once a year.</alert> The period of time between two interest payments is called the <alert>compounding period</alert>.
+      </p>
+
+      <p>
+        If compound interest is paid once a year, the compounding period is one year. We say the interest is <alert>compounded annually</alert>.
+      </p>
+
+      <p>
+        If compound interest is paid twice a year, the compounding period is six months. We say the interest is <alert>compounded semiannually</alert>.
+      </p>
+
+      <p>
+        If compound interest is paid four times a year, the compounding period is three months. We say the interest is <alert>compounded quarterly</alert>.
+      </p>
+
+      <p>
+        If compound interest is paid every month of a year, the compounding period is twelve months. We say the interest is <alert>compounded monthly</alert>.
+      </p>
+
+      <p>
+        In general, if compound interest is paid <alert>n</alert> times per year, we say the interest is <alert>n compounding periods per year</alert>.
+      </p>
+      [enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners] If <m>P</m> dollars are deposited at rate <m>r</m>, in decimal form, subject to compound interest paid n times per year, then the amount, <m>A</m>, of money in the account after t years is given by
+      <md>
+        A = P\left(1+\dfrac{r}{n}\right)^{nt}
+      </md>
+
+      where the amount <m>A</m> is the account's <alert>future value</alert> and the principal <m>P</m> is its <alert>present value</alert>.You deposit $7,500 in a savings account that has a rate of 6%. The interest is compounded monthly. How much money will you have after five years? Find the interest after five years.<p />[enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners] If <m>A</m> dollars are to be accumulated in <m>t</m> years in an account that pays rate <m>r</m> compounded <m>n</m> times per year, then the present value, <m>P</m>, that needs to be invested now is given by
+      <md>
+        P=\dfrac{A}{ \bigl( 1+ \frac{r}{n}\bigr)^{nt}}
+      </md>
+      [Calculating present value] How much money should be deposited in an account today that earns 8%compounded monthly so that it will accumulate to $20,000 in five years?
+      <p>
+      </p>
+
+      <p>
+        The <alert>annual percentage yield (APY),</alert> or the <alert>effective interest rate</alert>, is the simple interest rate that produces the same amount of money in an account at the end of one year as when the account is subject to compound interest at a stated rate.
+      </p>
+      [enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners] Suppose that an investment has a nominal interest rate, <m>r</m>, in decimal form, and pays compound interest <m>n</m> times per year. The investment's <alert>effective annual yields</alert>, APY, is given by
+      <md>
+        Y=\bigl( 1+\frac{r}{n}\bigr)^{n}-1
+      </md>
+
+      [Understanding effective annual yield] You deposit $4000 in an account that pays 8%interest compounded monthly. 1. Find the future value after one year.  2. Use the future value formula for simple interest to determine the effective annual yield.<p />
+      <solution>
+        <p>
+          By the formula for future value
+          <md>
+            A = P(1+ \dfrac{r}{n})^{nt}=4000(1+\dfrac{0.08}{12})^{12 \cdot 1}\approx \$4,332.00
+          </md>
+          Rounded to nearest cent, the amount in the savings account after one year in $4332.00.
+        </p>
+
+        <p>
+          The effective annual yield is a simple interest rate. We use the future value formula for simple interest to determine the simple interest rate that produces a future value of $4332 for $4000 deposit after one year.
+        </p>
+        A = &#x26; P(1+rt) &#x26;    4332 = &#x26; 4000(1+r(1))&#x26;    4332 = &#x26; 4000+4000r &#x26;   332 = &#x26; 4000r &#x26;    r = &#x26; 0.083=8.3%&#x26;
+        <p>
+          You will pay a simple interest rate of 8.3%. This means that money invested at 8.3%simple interest earns the same amount in one year as money invested at 8%interest compounded monthly.
+        </p>
+      </solution>
+
+      <p>
+      </p>
+
+      [Calculating effective annual yield] A passbook savings account has a nominal rate of 5%. The interest is compounded daily. Find the account's effective annual yield.(Assume 365 days in a year).<p />You deposit $1000 in a savings account at a bank that has a rate of 2.95%. The interest is compounded quarterly.
+      <ol>
+        <li>
+          <p>
+            How much money will you have after ten years? Round up to the nearest cent.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            Find the interest.
+          </p>
+        </li>
+      </ol>
+
+      <p>
+      </p>
+
+      Suppose that you have $10,000 to invest. Which investment yield the greater return over 5 years: 7.55%compounded quarterly or 7.6%compounded semiannually?<p />How much money should be deposited today in an account that earns 5%compounded quarterly so that it will accumulate to $15,000 in ten years?<p />You deposit $7,500 in an account that pays 4.75%interest compounded monthly. Determine the effective annual yield.
+      <p>
+      </p>
+
+      At the time of her grandson's birth, a grandmother deposits $5,000 in an account that pays 6%compounded monthly. What will be the value of the account at the child's twenty-first birthday, assuming that no other deposits or withdrawals are made during this period?<p />[make sense?] Determine whether each statement is True or False, explain your reasoning.
+      <ol>
+        <li>
+          <p>
+            My bank provides simple interest at 3.25%per year, but I can not determine if this is a better deal than a completing bank offering 3.25%compound interest without knowing the compounding period.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            My bank advertises a compound interest rate of 2.4%, although, without making deposits or withdrawals, the balance in my account increased by 2.43%in one year.
+          </p>
+        </li>
+      </ol>
+
+      <p>
+      </p>
+      A sum of $10,000 is invested at an annual rate of 3%. Find the balance in the account after 5 years subject to
+      <ol>
+        <li>
+          <p>
+            quarterly compounding
+          </p>
+        </li>
+
+        <li>
+          <p>
+            simple interest.
+          </p>
+        </li>
+      </ol>
+
+      <p />You deposit $3000 in an account that pays 4.5%interest compounded monthly
+        <ol>
+          <li>
+            <p>
+              Find the future value after one year
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Determine the effective annual yield.
+            </p>
+          </li>
+        </ol>
+
+        <p>
+        </p>
+
+        Parents wish to have $120,000 available for a child's education. If the child is now 1 year old, how much money must be set aside at 8%compounded monthly to meet their financial goal when the child is 18?<p />In 1777, Jacob DeHaven loaned George Washington's army $450,000 in gold and supplies. Due to a disagreement over the method of repayment (gold vs Continental money), DeHaven was never repaid, dying penniless. In 1989, his descendants sued the U.S. government over the 212-year-old debt. If the DeHavens used an interest rate of 6%and daily compounding (the rate offered by the Continental Congress in 1777), how much money did the DeHaven family demand in their lawsuit?
+        <p>
+        </p>
+      </section>
+
+      <section>
+        <title>Saving Money: Annuities</title>
+
+        [enhanced,width=6.5in,center upper,size=fbox,drop shadow southwest,sharp corners] An <alert>annuity</alert> is a sequence of equal (regular) payment made into an account over time periods. An IRA is an example of annuity. The value of an annuity is the sum of all deposits plus all interest paid.You deposit $1000 into savings plan at the end of each year for three years. The interest rate is 8%per year compounded annually.
+        <ol>
+          <li>
+            <p>
+              Find the value of annuity after three years.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Find the interest
+            </p>
+          </li>
+        </ol>
+
+        <p />
+          <solution>
+            <p>
+              Value at the end of year 1 <m>=~ \$1,000</m>
+            </p>
+
+            <p>
+              Value at the end of year 2 <m>=~ \$1,000(1+0.08)+\$1,000 ~=~ \$2,080</m>
+            </p>
+
+            <p>
+              Value at the end of year 3 <m>=~ \$2,080(1+0.08)+\$1,000 ~=~ \$3,246.40</m>
+            </p>
+
+            <p>
+              The value of the annuity at the end of three years is $3,246.40. You made three payments of $1,000 each years a total of $3,000. The interest is <m>\$3, 246.40 - 3,000 = \$ 246.40</m>.
+            </p>
+          </solution>
+
+          <p>
+          </p>
+          [enhanced,width=6.5in,center upper,size=fbox,drop shadow southwest,sharp corners][Value of an annuity: interest compounded n times per year]If <m>P</m> is the deposit made the end of each compounding period for an annuity that pays an annual interest rate <m>r</m> compounded n times per year, the future value, <m>FV</m> or <m>A</m>, of the annuity after <m>t</m> years is
+          <md>
+            FV=A=\dfrac{P\left[(1+\dfrac{r}{n})^{nt}-1\right]}{\left(\dfrac{r}{n}\right)}
+          </md>
+          To save for retirement, you decide to deposit $1000 into an IRA at the end of each year for the next 30 years. If you can count on an account on an interest rate of 10%per year compounded annually
+          <ol>
+            <li>
+              <p>
+                How much will you have from the IRA after 30 years?
+              </p>
+            </li>
+
+            <li>
+              <p>
+                Find the interest.
+              </p>
+            </li>
+          </ol>
+
+          <p /><p />At age 25 to save for retirement, you decide to deposit $200 at the end of each month into an IRA that pays 7.5%compound monthly.
+            <ol>
+              <li>
+                <p>
+                  How much will you have from the IRA when you retire at age 65?
+                </p>
+              </li>
+
+              <li>
+                <p>
+                  Find the interest.
+                </p>
+              </li>
+            </ol>
+
+            <p />[make sense?] Determine whether each statement is True or False, explain your reasoning.
+              <ol>
+                <li>
+                  <p>
+                    With the same interest rate, compounding period, and time period, an annuity will generate more interest than a lump sum deposit.
+                  </p>
+                </li>
+
+                <li>
+                  <p>
+                    By putting $20 at the end of each month into an IRA that pays 3.5%compounded monthly, I'll be able to retire comfortably in just 30 years.
+                  </p>
+                </li>
+              </ol>
+
+              <p>
+              </p>
+              Parents of a baby girl are in a financial position to begin saving for her college education. They plan to have $100,000 in a college fund in 18 years by making regular, end-of-month deposits in an annuity that pays 9%compounded monthly.
+              <ol>
+                <li>
+                  <p>
+                    How much should they deposit each month?
+                  </p>
+                </li>
+
+                <li>
+                  <p>
+                    How much comes from interest?
+                  </p>
+                </li>
+              </ol>
+              You deposit $2000 into savings plan at the end of each year for three years. The interest rate is 10%per year compounded annually.
+              <ol>
+                <li>
+                  <p>
+                    Find the value of annuity after three years.
+                  </p>
+                </li>
+
+                <li>
+                  <p>
+                    Find the interest earned.
+                  </p>
+                </li>
+              </ol>
+
+              <p>
+              </p>
+              To save for retirement, you decide to deposit $3000 into an IRA at the end of each year for the <alert>next 10</alert> years. If you can count on an account on an interest rate of 9%per year compounded annually
+              <ol>
+                <li>
+                  <p>
+                    How much will you have from the IRA <alert>after 40</alert> years, assume no additional deposits or withdrawal after the 10 years of contribution?
+                  </p>
+                </li>
+
+                <li>
+                  <p>
+                    Find the interest earned.
+                  </p>
+                </li>
+              </ol>
+              At age 30 to save for retirement, you decide to deposit $200 at the end of each month into an IRA that pays 13.8%compound monthly.
+              <ol>
+                <li>
+                  <p>
+                    How much will you have from the IRA when you retire at age 65?
+                  </p>
+                </li>
+
+                <li>
+                  <p>
+                    Find the interest earned.
+                  </p>
+                </li>
+              </ol>
+
+              <p>
+              </p>
+
+              How much should you deposit at the end of each month into an IRA that pays 6.5%compounded monthly to have $2 million when you retire in 45 years? How much of the $2 million comes from interest?<p />At age 25, to save for retirement, you decide to deposit $100 at the end of each month in an IRA that pays 6.25%compounded monthly. How much will you have from the IRA when you retire at age 70? What is the interest you earned?<p />How much should you deposit at the end of every 3 months into an IRA that pays 6%compounded quarterly to have $1.5 million when you retire in 40 years? How much of the $1.5 million comes from interest?<p />
+            </section>
+
+            <section>
+              <title>Borrowing Money: Car Loans</title>
+
+              <p>
+                A loan that you pay off with weekly or monthly payments, or payments in some other time period, is called an <alert>installment loan</alert>.
+              </p>
+
+              <p>
+                <alert>Fixed installment loans</alert> have a fixed interest rate and are paid off with monthly payments over it specified amount of time. <alert>Down payment</alert> is a cash payment made up front towards the total purchases price of the goods or service.
+              </p>
+
+              [enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners] 1. Amount financed (what the consumer borrow) <m>=</m> Cash price <m>-</m> Down payment2. Total installment price (sum of all monthly payment plus down payment) <m>=</m> total of all monthly payments <m>+</m> Down payment.3. Finance charge (interest on the installment loan) <m>=</m> Total installment price <m>-</m> Cash price You decide to purchase a pick-up truck that costs $9,345.00. You can finance the truck by paying $300 at the time of purchase, the <alert>down payment,</alert> and $194.38 per month for 60 months.A loan like this that has a schedule for paying a fixed amount each period is a <alert>fixed installment loan</alert>. Determine the amount financed, the total installment price and the finance charge.<p />
+              <solution>
+                <p>
+                  1. Amount financed <m>=</m> Cash price <m>-</m> Down payment <m>= 9345-300=\$9045.</m> 2. Total of all monthly payment is <m>194.38/month \times 60 months = 194.38 \times 60</m> Total installment price <m>=</m> total of all monthly payments <m>+</m> Down payment.
+                  <md>
+                    (194.38 \times 60) + 300 = 11,662.80 +300 =\$11,962.80
+                  </md>
+                  3. Finance charge <m>=</m> Total installment price <m>-</m> Cash price <m>=11,962.80-9345=\$2617.80.</m>
+                </p>
+              </solution>
+
+              <p />The cost of a Camry is $26,500, which can be financed by paying $4,000 down and $550.50 per month for 60 months.
+                <ol>
+                  <li>
+                    <p>
+                      Determine the amount financed.
+                    </p>
+                  </li>
+
+                  <li>
+                    <p>
+                      Determine the total installment price.
+                    </p>
+                  </li>
+
+                  <li>
+                    <p>
+                      Determine the finance charge.
+                    </p>
+                  </li>
+                </ol>
+
+                <p>
+                </p>
+                [enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners][Loan Payment Formula for fixed Installment Loans] The regular payment amount, PMT, required to repay a loan of P dollars paid n times per year over t years at an annual rate r is given by
+                <md>
+                  {\bfseries PMT=\displaystyle\frac{P\left(\displaystyle\frac{r}{n}\right)}{\left[1-\left(1+\displaystyle\frac{r}{n}\right)^{-nt}\right]}}
+                </md>
+
+                Jeff wants to buy a Mercedes-Benz midsize SUV that costs$48,000. After a down payment of $10,000 he finances $38,000. If Jeff has an APR of 5%for 48-month loan, what is Jeff's monthly payment?<p />Mike bought a new car and financed $25,000 to make the purchase. He financed the car for 60 mo. with an APR of 6.5%, what is Mike's monthly payment, total cost of Mike's car and total interest Mike pays over the life of the loan.<p /><p />Suppose that you decide to borrow $40,000 for a BMW-X1. You can select one of the following loans, each requiring regular monthly payments:
+                <blockquote>
+                  <p>
+                    Installment Loan A: three-year loan at 6% Installment Loan B: five-year loan at 7.5%
+                  </p>
+                </blockquote>
+
+                <ol>
+                  <li>
+                    <p>
+                      Find the monthly payments and the total interest for Loan A.
+                    </p>
+                  </li>
+
+                  <li>
+                    <p>
+                      Find the monthly payments and the total interest for Loan B.
+                    </p>
+                  </li>
+
+                  <li>
+                    <p>
+                      Compare the monthly payments and total interest for the two loans.
+                    </p>
+                  </li>
+                </ol>
+
+                <p />[enhanced,width=6.5in,center upper,size=fbox,drop shadow southwest,sharp corners] [The Cost of Gasoline]
+                  <md>
+                    \mbox{ Annual fuel expens}e=\dfrac{\mbox{annual miles driven}}{\mbox{miles per gallon}}\times \mbox{price per gallon}
+                  </md>
+
+                  Suppose that you drive 15,000 miles per year and gas averages $4 per gallon. What will you save in annual fuel expenses by owning a hybrid car averaging 50 miles per gallon rather than an SUV averaging 12 miles per gallon?Suppose that you drive 12,000 miles per year and gas averages $3.79 per gallon. What will you save in annual fuel expenses by owning a hybrid car averaging 45 miles per gallon rather than an SUV averaging 25 miles per gallon?<p />
+                </section>
+
+                <section>
+                  <title>Borrowing Money: Mortgage</title>
+
+                  <p />[enhanced,width=6.35in,center upper,size=fbox,drop shadow southwest,sharp corners] A <alert>mortgage</alert> is a long-term loan (perhaps up to 15 or 30 years) for the purpose of buying a home, and for which the property is pledged as security for payment.The <alert>down payment</alert> is the portion of the sale price of the home that the buyer initially pays to the seller. The minimum required down payment is computes as a percentage of the sale price.The <alert>amount of the mortgage</alert> is the difference between the sale price and the down payment.The <alert>points</alert> are charged for your mortgage. One point equals one percent of the loan amount.
+                    <p>
+                      For example, you make a 10%down payment of $120,000 home, the amount of the mortgage is <m>\$120,000-\$12,000 =\$108,000</m>. So, if your mortgage is $108,000, one point is $1,080. You pay these points up front when you begin the mortgage.
+                    </p>
+
+                    <p>
+                      Many financial institutions or mortgage companies provide mortgage loans. Some companies, called <alert>mortgage broker</alert> offer to find you a mortgage lender willing to make you a loan. Mortgages can have a fixed interest rate or a variable interest rate. <alert>Fixed-rate mortgages</alert> have same monthly payment during the entire time of the loan.
+                    </p>
+                    The price of a home is $195,000. The bank requires a 10%down payment and two points at the time of closing. The cost of the home is financed with 30-year fixed rate mortgage at 7.5%.
+                    <ol>
+                      <li>
+                        <p>
+                          Find the required down payment.
+                        </p>
+                      </li>
+
+                      <li>
+                        <p>
+                          Find the amount of the mortgage.
+                        </p>
+                      </li>
+
+                      <li>
+                        <p>
+                          How much must be paid for the two points at closing?
+                        </p>
+                      </li>
+
+                      <li>
+                        <p>
+                          Find the monthly payment
+                        </p>
+                      </li>
+
+                      <li>
+                        <p>
+                          Find the total interest paid over 30 years.
+                        </p>
+                      </li>
+                    </ol>
+
+                    <p />
+                      <solution>
+                        <p>
+                          <ol>
+                            <li>
+                              <p>
+                                The required down payment is 10%of $195,000 or
+                                <md>
+                                  0.10 \times \$195,000=\$19,500.
+                                </md>
+                              </p>
+                            </li>
+
+                            <li>
+                              <p>
+                                The amount of the mortgage is the difference between the price of the home and the down payment. Amount of mortgage <m>=</m> sale price <m>-</m> down payment
+                                <md>
+                                  \mbox{Amount of mortgage}=\$195,000- \$19,500=\$175,500.
+                                </md>
+                              </p>
+                            </li>
+
+                            <li>
+                              <p>
+                                To find the cost of two points on a mortgage of $175,500,
+                                <md>
+                                  \mbox{2 points}= \mbox{ 2 \% of mortgage }=0.02 \times \$175,500=\$3510.
+                                </md>
+                                The down payment($19,500) is paid to the seller and the cost of two points ($3510) is paid to the lending institution.
+                              </p>
+                              [enhanced,width=6.5in,center upper,size=fbox,drop shadow southwest,sharp corners] [Computing Monthly Mortgage Payments] using a formula: The monthly mortgage payment, PMT, required to repay a loan of P dollars paid n times per year over t years at an annual rate r is given by
+                              <md>
+                                {\bfseries PMT=\displaystyle\frac{P\left(\displaystyle\frac{r}{n}\right)}{\left[1-\left(1+\displaystyle\frac{r}{n}\right)^{-nt}\right]}}
+                              </md>
+                            </li>
+
+                            <li>
+                              <p>
+                                The monthly payments are
+                                <md>
+                                  PMT=\displaystyle\frac{175500\left(\displaystyle\frac{0.075}{12}\right)}{\left[1-\left(1+\displaystyle\frac{0.075}{12}\right)^{-12 \cdot 30}\right]}~ =
+                                </md>
+                              </p>
+                            </li>
+
+                            <li>
+                              <p>
+                                The total payments are
+                                <md>
+                                  Total ~monthly~Payment=monthly~payments~\times 12 \times years
+                                </md>
+                                The interest paid over 30 years is
+                                <md>
+                                  Interest=total~monthly~payments~-amount~of~mortgage
+                                </md>
+                              </p>
+                            </li>
+                          </ol>
+                        </p>
+                      </solution>
+
+                      <p>
+                      </p>
+                      [Using monthly mortgage payment] In Example <xref ref="example" />, the $175,500 mortgage was financed with a 30-years-fixed rate at 7.5%.
+                      <ol>
+                        <li>
+                          <p>
+                            Find the monthly payment.
+                          </p>
+                        </li>
+
+                        <li>
+                          <p>
+                            Find the total interest paid over 30 years.
+                          </p>
+                        </li>
+
+                        <li>
+                          <p>
+                            Find the total interest paid over 15 years.
+                          </p>
+                        </li>
+
+                        <li>
+                          <p>
+                            How much interest is saved by reducing the mortgage from 30 to 15 years?
+                          </p>
+                        </li>
+                      </ol>
+
+                      <p /><p />The price of condominium is $280,000. The bank requires a 5%down payment and one point at the time of closing. The cost of the condominium is finance with a 30 years fixed rate mortgage at 8%.
+                        <ol>
+                          <li>
+                            <p>
+                              Find the required down payment.
+                            </p>
+                          </li>
+
+                          <li>
+                            <p>
+                              Find the amount of the mortgage.
+                            </p>
+                          </li>
+
+                          <li>
+                            <p>
+                              How much must be paid for the one point at closing?
+                            </p>
+                          </li>
+
+                          <li>
+                            <p>
+                              Find the monthly payment by using the monthly payment formula.
+                            </p>
+                          </li>
+
+                          <li>
+                            <p>
+                              Find the total cost of interest over 30 years.
+                            </p>
+                          </li>
+                        </ol>
+
+                        <p />A student graduates from college with a loan of $36,000. The interest rate is 8%and the loan term is 10 years.
+                          <ol>
+                            <li>
+                              <p>
+                                Find the monthly payments and the total interest for the loan.
+                              </p>
+                            </li>
+
+                            <li>
+                              <p>
+                                If the interest rate remains at 8%and the loan term is reduced to 5 years, how much more must the student pay each month and how much less will be paid in total interest?
+                              </p>
+                            </li>
+                          </ol>
+
+                          <p />Which mortgage loan has the greater total cost and by how much? A $210,000 mortgage with two loan options: Mortgage A: 20-year fixed at 7%with closing costs of $3,000 and 2 pts.  Mortgage B: 20-year fixed at 6.75%with closing costs of $1,750 and 4 pts.
+                            <p>
+                            </p>
+                            [enhanced,width=6.5in,center upper,size=fbox,drop shadow southwest,sharp corners] [Maximum purchase price formula]The <alert>maximum purchase price</alert> for a house is given by
+                            <md>
+                              max~ purchase~ price = \dfrac{PMT\cdot\left[1-\left(1+\dfrac{r}{n}\right)^{-nt}\right]}{\left(\dfrac{r}{n}\right)}
+                            </md>
+
+                            where the monthly mortgage payment, PMT, paid n times per year over t years at an annual rate r.Amanda and Fred are buying a house on a 30-year mortgage. They can only pay $800 per month for a mortgage. If they have an APR of 3.75%, what is the maximum price of a mortgage that they can take out?<p />Suppose you want to purchase a house and take-home pay is $3,220 per month. You wish to stay within recommended guidelines for mortgage amounts by spending 1/4 of of your take-home pay on a house payment. You have $15,300 saved for a down payment. With your excellent credit and the down payment you can get an APR from local bank of $3.28%compounded monthly. What is the total cost of a house you could afford with a 15-year mortgage? What is the most that you could afford with a traditional 30-year mortgage instead of a 15-year?<p />
+                          </section>
+
+                          <section>
+                            <title>Borrowing Money: Credit Cards</title>
+
+                            <p>
+                              Using a credit card is an example of an open-end installment loan, commonly called <alert>revolving credit</alert>. Open-end loans differ from fixed installment loans in that there is no schedule for paying a fixed amount each period. <alert>Credit card loans</alert> require users to make only a minimum monthly payment that depends on the unpaid balance and interest rate.
+                            </p>
+
+                            <p>
+                              Most credit card customers are billed every month. Customers receive a statement, called an <alert>itemized billing</alert>, that contains the unpaid balance on the first day of the billing period, the total balance owed on the last day the billing period, the date of the last day of the billing period, the payment due date and the minimum payment required.
+                            </p>
+
+                            <p>
+                              One method for calculating interest on credit cards is the <alert>unpaid balance method</alert>. Interest is calculated on the unpaid balance on the first day of the billing period less payments and credits. The month where no interest is accruing is called a <alert>gracing period</alert>.
+                            </p>
+
+                            <p>
+                              Note that we don't cover the average daily balance method and the previous balance method.
+                            </p>
+                            [Balance due on a credit card] A VISA card calculates interest using the unpaid balance method. The monthly interest rate is 1.3%on the unpaid balance on the first day of the billing period less payments and credits. Here are some details in the itemized billing on May 1 to May 31.May 1 balance $1350, Payment received May 8 $250 Purchases charged to the VISA account:Airline tickets $375, Books $57, Meals $65 Last day of billing period May 31,Payment due date June 9
+                            <ol>
+                              <li>
+                                <p>
+                                  Find the interest due on the payment due date.
+                                </p>
+                              </li>
+
+                              <li>
+                                <p>
+                                  Find the total balance owed on the last day of the billing period.
+                                </p>
+                              </li>
+
+                              <li>
+                                <p>
+                                  This card requires a $10 minimum monthly payment if the total balance owed on the last day of the billing period is less than $360. Otherwise, the minimum monthly payment is 1/36 of the balance owed on the last day of the billing period, rounded to the nearest whole dollar. What is the minimum monthly payment due by June 9?
+                                </p>
+                              </li>
+                            </ol>
+
+                            <p />
+                              <solution>
+                                <p>
+                                  <ol>
+                                    <li>
+                                      <p>
+                                        The monthly interest rate is 1.3%on the unpaid balance on the first day of the billing period $1350 less payments and credits $250. The interest due is
+                                        <md>
+                                          I=prt=(1350-250)\times 0.013 \times 1= 1100 \times 0.013 \times 1 =\$14.30.
+                                        </md>
+                                        The interest due on the payment due date is $14.30.
+                                      </p>
+                                    </li>
+
+                                    <li>
+                                      <p>
+                                        Balance owed = unpaid balance + interest + charges for three items    = <m>\$1100 \quad +\$14.30+ \quad \$375 + \quad \$57+ \quad \$ 65</m>    = $1611.30. The total balance owed on the last day of the billing period is $1611.30.
+                                      </p>
+                                    </li>
+
+                                    <li>
+                                      <p>
+                                        Because the balance owed on the last day of the billing period, $1611.30, exceeds $360, the customer must pay a minimum of 1/36 of the balance owed.
+                                        <md>
+                                          \mbox{Minimum monthly payment}=\frac{\mbox{balance owed}}{36}=\frac{\$ 1611.30}{36}\approx \$45
+                                        </md>
+                                        Rounded to the nearest whole dollar, the minimum monthly payment due by June 9 is $45.
+                                      </p>
+                                    </li>
+                                  </ol>
+                                </p>
+                              </solution>
+
+                              <p>
+                              </p>
+
+                              <p />A credit card calculates interest using the unpaid balance method. The monthly interest rate is 1.6%on the unpaid balance on the first day of the billing period less payments and credits. Here are some of the details in the October 1<ndash />October 31 itemized billing:
+                                <tabular>
+                                  <row>
+                                    <cell>October 1</cell>
+                                    <cell>Balance</cell>
+                                    <cell />
+                                    <cell>$4,720</cell>
+                                  </row>
+
+                                  <row>
+                                    <cell>October 8</cell>
+                                    <cell>Payment received</cell>
+                                    <cell />
+                                    <cell>$1,000</cell>
+                                  </row>
+
+                                  <row>
+                                    <cell>October 1-31</cell>
+                                    <cell>Purchase charged to the account:</cell>
+                                    <cell>Computer</cell>
+                                    <cell>$1,025</cell>
+                                  </row>
+
+                                  <row>
+                                    <cell />
+                                    <cell />
+                                    <cell>Meals</cell>
+                                    <cell>$45</cell>
+                                  </row>
+
+                                  <row>
+                                    <cell>October 31</cell>
+                                    <cell>Last day of the billing period</cell>
+                                    <cell />
+                                    <cell />
+                                  </row>
+
+                                  <row>
+                                    <cell>November 9</cell>
+                                    <cell>Payment due</cell>
+                                  </row>
+                                </tabular>
+
+                                <ol>
+                                  <li>
+                                    <p>
+                                      Find the interest due on the payment due date
+                                    </p>
+                                  </li>
+
+                                  <li>
+                                    <p>
+                                      Find the total balance owed on the last day of the billing period
+                                    </p>
+                                  </li>
+
+                                  <li>
+                                    <p>
+                                      This credit card requires $15 minimum monthly payment if the total balance owed on the last day of the billing period is less than $360. Otherwise, the minimum monthly payment is 1/36 of the balance owed on the last day of the billing period. What is the minimum monthly payment due by November 9?
+                                    </p>
+                                  </li>
+                                </ol>
+
+                                <p />A particular credit card calculates interest using the unpaid balance method. The monthly interest rate is 1.25%on the unpaid balance on the first day of the billing period less payments and credits. Here are some of the details in the June 1st <ndash />June 30th itemized billing: \parindent48ptJune 1 Balance: $1,535 Payment Received June 10: $125 Purchases charged to the account: groceries, $55, clothing, $120, and car repair, $273 Last Day of the Billing Period: June 30 Payment Due Date: July 10
+                                  <ol>
+                                    <li>
+                                      <p>
+                                        Find the interest due on the payment due date.
+                                      </p>
+                                    </li>
+
+                                    <li>
+                                      <p>
+                                        Find the total balance owed on the last day of the billing period.
+                                      </p>
+                                    </li>
+
+                                    <li>
+                                      <p>
+                                        This credit card requires a $15 minimum monthly payment if the total balance owed on the last day of the billing period is less that $350. Otherwise, the minimum monthly payment is 1/24 of the balance owed on the last day of the billing period, rounded to the nearest whole dollar. What is the minimum monthly payment due on July 10?
+                                      </p>
+                                    </li>
+                                  </ol>
+
+                                  <p /><p />
+                                    <subsection>
+                                      <title>Skills Checklist for Consumer Mathematics and Financial Management</title>
+
+                                      <p>
+                                        This is a list of the key topics or skills from this chapter. If I were studying for the exam I would make sure that I knew all of these.
+                                      </p>
+
+                                      <p>
+                                        All of these skills were used in homework and on the problem set so you can use these to help you verify if you know a topic.
+                                      </p>
+
+                                      <p>
+                                        <alert>Calculations Reminders</alert>
+                                        <ol>
+                                          <li>
+                                            <p>
+                                              always list all of the values for the variables in the equation before solving it
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              always list the steps of each calculation to help you find errors - DON'T just plug everything into the calculator and expect the answer to be right - some of these formulas are complicated and doing out the steps avoids errors
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              always ask yourself does my answer make sense
+                                            </p>
+                                          </li>
+                                        </ol>
+                                      </p>
+
+                                      <p>
+                                        <alert>Simple Interest</alert>
+                                        <ol>
+                                          <li>
+                                            <p>
+                                              Find the interest: <m>I = Prt</m>  <m>I</m> Interest, <m>P</m> Principal, <m>r</m> Rate, <m>t</m> Time in years, given any 3 of the values find the fourth
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Calculate the Present Value: <m>A = P (1 +rt)</m>
+                                            </p>
+                                          </li>
+                                        </ol>
+                                      </p>
+
+                                      <p>
+                                        <alert>Time Conversions: fractions of years</alert>
+                                        <ol>
+                                          <li>
+                                            <p>
+                                              12 months in a year
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              4 quarters in a year
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              52 weeks in a year
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              365 days in a year (use this for our calculations)
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              7 months is 7/12
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              18 months is 18/12 or 1.5 or 1 1/2
+                                            </p>
+                                          </li>
+                                        </ol>
+                                      </p>
+
+                                      <p>
+                                        <alert>Compound Interest</alert>
+                                        <ol>
+                                          <li>
+                                            <p>
+                                              Calculating Compound Interest: FORMULA <m>A=P ( 1+ r/n )^{nt}</m>
+                                            </p>
+
+                                            <p>
+                                              If you invest <m>P</m> dollars in an account that has a rate of <m>r</m> compounded <m>n</m> times per year for <m>t</m> years how much interest will you earn?
+                                            </p>
+
+                                            <p>
+                                              (PARNT) <m>P=</m> Principal, <nbsp /> <m>A=</m> Future Value or Accumulated balance, <nbsp /> <m>r=</m> Rate, <nbsp /> <m>n=</m> Number of times it compounds in one year,<nbsp /> <m>t=</m> Time in years, <nbsp /> and <m>I=</m> Interest<nbsp />
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Present Value: FORMULA <m>P=A/(1+r/n )^{nt}</m> If <m>A</m> dollars are to be accumulated in <m>t</m> years in an account that has rate <m>r</m> compounded n times per year then the present value <m>P</m> is the amount that needs to be invested to get to <m>A</m> dollars
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Effective Annual Yield:
+                                            </p>
+
+                                            <p>
+                                              is the simple interest rate that produces the same amount of money in an account at the end of 1 year as a compound interest account would produce
+                                            </p>
+
+                                            <p>
+                                              FORMULA <m>Y =(1+ r/n)^{n}- 1</m>
+                                            </p>
+
+                                            <p>
+                                              What is the Effective Annual Yield of an account paying rate <m>r</m> that compounds <m>n</m> times per year?
+                                            </p>
+                                          </li>
+                                        </ol>
+                                      </p>
+
+                                      <p>
+                                        <alert>Annuities</alert>
+                                      </p>
+
+                                      <p>
+                                        <ol>
+                                          <li>
+                                            <p>
+                                              Make periodic deposits
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Formulas
+                                            </p>
+
+                                            <p>
+                                              <ol>
+                                                <li>
+                                                  <p>
+                                                    Value of an annuity where the interest compounds n times per year and the annuity covers t years calculates the amount at the end of the annuity
+                                                  </p>
+
+                                                  <p>
+                                                    Formula <m>\displaystyle A=\frac{P[(1+r/n )^{(nt)}-1]}{r/n}</m> known <m>P, r, n</m> and <m>t</m> Find <m>A</m>
+                                                  </p>
+
+                                                  <p>
+                                                    If <m>P</m> is deposited at the end of each compounding period for an annuity that pays an annual interest rate of <m>r</m> compounding <m>n</m> times per year, the value of the annuity after <m>t</m> years is <m>A</m>
+                                                  </p>
+                                                </li>
+
+                                                <li>
+                                                  <p>
+                                                    Regular Payments needed to achieve a financial goal calculates the amount to be deposited each compounding period
+                                                  </p>
+
+                                                  <p>
+                                                    Formula <m>P=\displaystyle \frac{A (r/n )}{[(1+r/n )^{nt}-1]}</m> known what <m>A, r, n</m> and <m>t</m> Find <m>P</m>
+                                                  </p>
+                                                </li>
+
+                                                <li>
+                                                  <p>
+                                                    The deposit <m>P</m> that must be made at the end of each compounding period into an annuity that past an annual interest rate <m>r</m>, compounds <m>n</m> times per year in order to achieve the financial goal <m>A</m> after <m>t</m> years
+                                                  </p>
+                                                </li>
+                                              </ol>
+                                            </p>
+                                          </li>
+                                        </ol>
+                                      </p>
+
+                                      <p>
+                                        <alert>Amortization</alert>
+                                      </p>
+
+                                      <p>
+                                        <ol>
+                                          <li>
+                                            <p>
+                                              Car loans
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Mortgage loans - a loan to buy a large item (a home) that you pay back over a time period
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              know how to :
+                                            </p>
+
+                                            <p>
+                                              calculate the required down payment %x cost of the home
+                                            </p>
+
+                                            <p>
+                                              the amount of the mortgage
+                                            </p>
+
+                                            <p>
+                                              cost of home - down payment
+                                            </p>
+
+                                            <p>
+                                              points: amount borrowed <m>\times</m> number of points
+                                            </p>
+
+                                            <p>
+                                              points as a decimal 1 pt = 1%=.01  2 pt = 2%=.02
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              calculate the monthly payment Formula: <m>\displaystyle PMT=\frac{(P (r/n ))}{([1- (1+r/n )^{(-nt)}])}</m>
+                                            </p>
+
+                                            <p>
+                                              amount you pay each month for the life of the loan
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              the total interest paid over the life of the loan <m>=</m> (monthly payment <m>\times</m> number of years <m>\times</m> number of payments per year) MINUS cost of the home
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Calculate maximum purchase price
+                                            </p>
+                                          </li>
+                                        </ol>
+                                      </p>
+
+                                      <p>
+                                        <alert>Credit Cards</alert>-unpaid balance method
+                                      </p>
+                                    </subsection>
+                                  </section>
+
+                                  <section>
+                                    <title>Identify the formula to use</title>
+
+                                    <p>
+                                      <ol>
+                                        <li>
+                                          <p>
+                                            Lonnie needs extra money to buy a truck to start up a delivery service. He takes out a simple interest loan for $7,000 for 6 months at a rate of 7.25%. How much interest must he pay, and what is the future value of the loan?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            If you placed $1 into an account that paid interest at a rate of 5%and compounded the interest daily, how much would that account is worth in 300 years?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            You are purchasing a house for $155,000. The bank requires a down payment of 15%and 2.25 points at closing. The bank will give you a 20 year mortgage at 3.8%. What is the monthly payment you will make? What is the total interest paid?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            You deposit $8,500 for 9 years in an account that earns 2.5%interest and compounds weekly. How much interest will you earn?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            You lend $650 dollars to your younger brother for tuition. He agrees to pay you back $720 in 4 months. What is the interest rate he paid you?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            A mother invests $2000 in a bank account at the time of her daughter's birth. The interest is compounded quarterly at a rate of 8%. What will be the value of the daughter's account on her twentieth birthday?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            Your grandmother lent you $2000 for 4 years to buy a car. You agreed to pay her 5%interest. How much do you have to pay her in total at the end of 4 years?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            Which is the better choice: $1000 deposited for a year at a rate of 5.5%compounded semiannually or at a rate of 5.4%compounded quarterly?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            Ellen puts $100 each month into an IRA that pays 7.4%annually. How much money will she have in 30 years for her retirement? How much will come from interest?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            You want to save for your three year olds college education. You decide that you need $200,000 in 12 years. How much do you need to deposit monthly into an account that pays 8.7%interest and compounds monthly.
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            Joe and Susan are purchasing a condo for $350,000. The bank requires a down payment of 30%and 4.75 points at closing. You are considering a 15 year mortgage at 4.75%and a 30 year mortgage at 3.2%. Which mortgage will result in a lower monthly payment?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            Pete wants to buy a boat in 4 years. The boat costs $100,000. How much money does he need to deposit weekly into an account that pays 3.5%interest compounded weekly?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            How much money should be deposited today in an account that earns 10%compounded semiannually so that it will accumulate to $1000 in 12 years?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            Juan can save $50 every week for his honeymoon. If Juan is getting married in two years how much money will he have spent on the trip if he puts it into an annuity that pays 6%?
+                                          </p>
+                                        </li>
+
+                                        <li>
+                                          <p>
+                                            How much money should be deposited today in an account that earns 8%compounded quarterly so that it will accumulate to $3800 in 12 years?
+                                          </p>
+                                        </li>
+                                      </ol>
+                                    </p>
+
+                                    <p />
+                                    </section>
+
+                                    <section>
+                                      <title>Chapter Exercise</title>
+
+                                      <p>
+                                        <ol>
+                                          <li>
+                                            <p>
+                                              Suppose a local sales tax rate is 4.5%and you purchase a car for $28,500.
+                                            </p>
+
+                                            <p>
+                                              <ol>
+                                                <li>
+                                                  <p>
+                                                    How much sales tax is paid?
+                                                  </p>
+                                                </li>
+
+                                                <li>
+                                                  <p>
+                                                    How much is the total cost of the car?
+                                                  </p>
+                                                </li>
+                                              </ol>
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Suppose that you drive 15,000 miles per year and gas averages $3.99 per gallon. What will you save in annual fuel expenses by owning a hybrid car averaging 45 miles per gallon rather than an SUV averaging 28 miles per gallon?
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              A bank offers a CD that pays a simple interest rate of 5.25%. How much must you put in this CD now in order to have $5,000 for college tuition in five years?
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              How much money should be deposited today in an account that earns 5%compounded quarterly so that it will accumulate to $15,000 in ten years?
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              The cost of washer-dryer is $1,100. We can finance this by paying $100 down and $110 per month for 12 months. Determine the finance charge.
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              At the time of her grandson's birth, a grandmother deposits $5,000 in an account that pays 6%compounded monthly. What will be the value of the account at the child's twenty-first birthday, assuming that no other deposits or withdrawals are made during this period?
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              You deposit $7,500 in an account that pays 4.75%interest compounded monthly. Find the future value after one year. Use the future value formula for simple interest to determine the effective annual yield.
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Find the value of each annuity and the interest. $1,000 at the end of every 6 months at a rate of 4.5%compounded semiannually for 10 years.
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              Determine the periodic deposit and how much of the financial goal comes from deposits and how much comes from interest at: The end of every 3 months at a rate of 4.75%compounded quarterly for 35 years with a financial goal of $150,000.
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              A credit card has a monthly rate of 1.95%. In the September 1 -- September 30 itemized billing, the September 1 unpaid balance is $2675. A payment of $350 was received on September 7. There are no purchases or cash advances in this billing period. The payment due date is October 10. Find the interest due on this date using: the unpaid balance method. Find the total balance.
+                                            </p>
+                                          </li>
+
+                                          <li>
+                                            <p>
+                                              A student graduates from college with a loan of $36,000. The interest rate is 8%and the loan term is 10 years.
+                                            </p>
+
+                                            <p>
+                                              <ol>
+                                                <li>
+                                                  <p>
+                                                    Find the monthly payments and the total interest for the loan.
+                                                  </p>
+                                                </li>
+
+                                                <li>
+                                                  <p>
+                                                    If the interest rate remains at 8%and the loan term is reduced to 5 years, how much more must the student pay each month and how much less will be paid in total interest?
+                                                  </p>
+                                                </li>
+                                              </ol>
+                                            </p>
+                                          </li>
+                                        </ol>
+                                      </p>
+                                    </section>
+                                  </chapter>
